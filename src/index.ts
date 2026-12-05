@@ -24,8 +24,8 @@ const HEADERS_ = 'headers' as const;
 
 interface StringArrayJoinWithComma {
   (arr: undefined | null): undefined,
-  (arr: string[] | undefined | null): string | undefined,
-  (arr: string[]): string
+  (arr: string[]): string,
+  (arr: string[] | undefined | null): string | undefined
 }
 const stringArrayJoinWithComma: StringArrayJoinWithComma = ((arr) => arr?.join(',')) as StringArrayJoinWithComma;
 
